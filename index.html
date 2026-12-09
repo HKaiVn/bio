@@ -80,6 +80,30 @@
     .social-copy strong { display: block; font-size: 14px; }
     .social-copy small { display: block; margin-top: 2px; color: #aeb8d0; font-size: 11px; }
     .arrow { color: #aab6d4; font-size: 20px; }
+
+    .music-card {
+      margin-top: 19px; padding: 15px; border-radius: 17px;
+      text-align: left; background: rgba(8, 13, 34, .78);
+      border: 1px solid rgba(33,200,255,.24);
+      box-shadow: inset 0 0 22px rgba(33,200,255,.045);
+    }
+    .music-heading { display: flex; align-items: center; gap: 10px; margin-bottom: 11px; }
+    .music-disc {
+      width: 38px; height: 38px; flex: 0 0 38px; display: grid; place-items: center;
+      border-radius: 50%; color: white; font-size: 18px;
+      background: linear-gradient(135deg, #ff2438, #672cff);
+      box-shadow: 0 0 18px rgba(255,36,56,.28);
+    }
+    .music-heading strong { display: block; font-size: 13px; }
+    .music-heading small { display: block; margin-top: 2px; color: #9eaccd; font-size: 10px; }
+    .music-status { margin-left: auto; color: #71dfff; font-size: 9px; font-weight: 800; letter-spacing: .08em; }
+    .video-frame { position: relative; width: 100%; aspect-ratio: 16 / 9; overflow: hidden;
+      border-radius: 11px; background: #050711; border: 1px solid rgba(255,255,255,.12); }
+    .video-frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+    .music-note { margin: 9px 1px 0; color: #aab5d0; font-size: 10px; line-height: 1.6; }
+    .music-note a { color: #70dfff; text-decoration: none; }
+    .music-note a:hover { text-decoration: underline; }
+
     .footer { margin: 24px 0 0; color: #8e99b8; font-size: 10px; letter-spacing: .08em; }
     .footer b { color: #ff5364; }
     @keyframes appear { from { opacity: 0; transform: translateY(18px) scale(.98); } to { opacity: 1; transform: none; } }
@@ -126,6 +150,28 @@
         <span class="arrow" aria-hidden="true">›</span>
       </a>
     </nav>
+
+    <section class="music-card" aria-label="Nhạc nền HKaiVn">
+      <div class="music-heading">
+        <span class="music-disc" aria-hidden="true">♫</span>
+        <span><strong>HKaiVn Music</strong><small>Nhạc nền từ YouTube</small></span>
+        <span class="music-status">MUSIC</span>
+      </div>
+      <div class="video-frame">
+        <iframe
+          src="https://www.youtube-nocookie.com/embed/D5DwLNzgVxY?list=PLeExnu3FAVRk&index=1&autoplay=1&mute=1&playsinline=1"
+          title="HKaiVn Background Music"
+          allow="autoplay; encrypted-media; picture-in-picture; web-share"
+          referrerpolicy="strict-origin-when-cross-origin"
+          allowfullscreen>
+        </iframe>
+      </div>
+      <p class="music-note">
+        Trình duyệt có thể chỉ cho phép tự phát ở chế độ im lặng. Hãy nhấn biểu tượng âm lượng trong trình phát YouTube để bật tiếng.
+        <a href="https://www.youtube.com/watch?v=D5DwLNzgVxY&list=PLeExnu3FAVRk&index=1" target="_blank" rel="noopener noreferrer">Mở trên YouTube</a>
+      </p>
+    </section>
+
     <p class="footer">© 2026 <b>HKaiVn</b> · THANKS FOR VISITING</p>
   </main>
 </body>
